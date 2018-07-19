@@ -6,3 +6,5 @@ http://blog.gainlo.co/index.php/category/system-design-interview-questions/
 
 Web architesh
 https://engineering.videoblocks.com/web-architecture-101-a3224e126947
+
+layer VS tier
