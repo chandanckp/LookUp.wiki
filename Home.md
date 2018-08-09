@@ -8,3 +8,5 @@ Web architesh
 https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 
 layer VS tier
+
+https://searchitoperations.techtarget.com/answer/Hardware-vs-software-load-balancer-Which-is-better-for-an-enterprise
