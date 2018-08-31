@@ -10,3 +10,9 @@ https://engineering.videoblocks.com/web-architecture-101-a3224e126947
 layer VS tier
 
 https://searchitoperations.techtarget.com/answer/Hardware-vs-software-load-balancer-Which-is-better-for-an-enterprise
+
+Thread
+https://www.ibm.com/developerworks/java/library/j-rtj3/index.html
+
+Rest
+https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
