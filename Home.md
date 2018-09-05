@@ -16,6 +16,7 @@ https://www.ibm.com/developerworks/java/library/j-rtj3/index.html
 
 Rest
 https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
+https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 
 OAuth
 https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
