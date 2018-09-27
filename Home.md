@@ -20,3 +20,5 @@ https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 
 OAuth
 https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
+
+https://www.thoughtworks.com/books/building-evolutionary-architectures
