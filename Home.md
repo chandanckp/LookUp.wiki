@@ -22,3 +22,6 @@ OAuth
 https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2
 
 https://www.thoughtworks.com/books/building-evolutionary-architectures
+
+CSDojo, GeeksForGeeks, Irfan Baqui, mycodeschool, Romanian Coder, Success In Tech, 
+There are many but I read mainly from Romanian Coder. 
